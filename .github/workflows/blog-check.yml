@@ -1,0 +1,39 @@
+name: 博客检查
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 统计文章数量
+        run: |
+          count=$(ls _posts | wc -l)
+          echo "文章数量：$count"
+
+      - name: 检查文章格式
+        run: |
+          fail=0
+          for f in _posts/*.md; do
+            if ! head -n 1 "$f" | grep -q '^---$'; then
+              echo "缺少 front matter: $f"
+              fail=1
+            fi
+          done
+          if [ "$fail" = "1" ]; then exit 1; fi
+          echo "所有文章都包含 front matter，检查通过"
+
+      - name: 写入运行摘要
+        run: |
+          {
+            echo "## 博客检查结果"
+            echo ""
+            echo "- 文章数量：$(ls _posts | wc -l)"
+            echo "- 检查时间：$(date -u '+%Y-%m-%d %H:%M UTC')"
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -2,7 +2,6 @@
 layout: post
 title: "Markdown 常用语法速查"
 date: 2026-12-23 09:00:00 +0800
-categories: 笔记
 ---
 
 写博客最常用的就是 Markdown，这里放一份速查表，忘了就翻出来看看。

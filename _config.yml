@@ -5,6 +5,7 @@ theme: minima
 show_excerpts: true
 
 header_pages:
+  - archive.md
   - about.md
 
 plugins:

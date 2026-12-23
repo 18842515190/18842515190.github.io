@@ -2,7 +2,6 @@
 layout: post
 title: "博客上线了：GitHub Pages + Jekyll 搭建记录"
 date: 2026-12-23 10:00:00 +0800
-categories: 随笔
 ---
 
 这是这个博客的第一篇文章，记录一下它是怎么搭起来的。
@@ -28,7 +27,6 @@ categories: 随笔
 layout: post
 title: "文章标题"
 date: 2026-12-23 09:00:00 +0800
-categories: 笔记
 ---
 ```
 

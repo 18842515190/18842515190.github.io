@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "博客上线了：GitHub Pages + Jekyll 搭建记录"
-date: 2026-12-23 15:00:00 +0800
+date: 2026-12-23 10:00:00 +0800
 categories: 随笔
 ---
 
@@ -27,12 +27,14 @@ categories: 随笔
 ---
 layout: post
 title: "文章标题"
-date: 2026-12-23 20:00:00 +0800
+date: 2026-12-23 09:00:00 +0800
 categories: 笔记
 ---
 ```
 
 下面直接写正文就行。提交后等一两分钟，GitHub Pages 会自动重新构建，新文章就会出现在首页。
+
+> 注意：`date` 不要写成未来的时间，否则 Jekyll 默认不会把文章发布出来。
 
 ## 接下来
 

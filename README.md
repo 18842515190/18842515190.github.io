@@ -14,7 +14,6 @@
 layout: post
 title: "文章标题"
 date: 2026-12-23 09:00:00 +0800
-categories: 笔记
 ---
 
 正文……
